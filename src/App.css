@@ -1,38 +1,250 @@
-.App {
-  text-align: center;
+/* RESET */
+* {
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+html, body {
+  margin: 0;
+  min-height: 100%;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* FULL SCREEN THEMES */
+body {
+  font-family: "Segoe UI", sans-serif;
 }
 
-.App-header {
-  background-color: #282c34;
+.app {
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 60px 20px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* DARK THEME – custom */
+.app.dark {
+  background: radial-gradient(
+    circle at top,
+    #0f172a,
+    #020617
+  );
+  color: #e5e7eb;
+}
+
+/* LIGHT THEME */
+.app.light {
+  background: #f9fafb;
+  color: #0f172a;
+}
+
+/* THEME TOGGLE */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+.dark .theme-toggle {
+  background: #020617;
+  color: #38bdf8;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+}
+
+.light .theme-toggle {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero h3 {
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #38bdf8;
+}
+
+/* RESUME BUTTON */
+.resume-btn {
+  margin-top: 25px;
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* SECTIONS */
+.section {
+  max-width: 1100px;
+  margin: auto;
+  margin-bottom: 80px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.section h2 {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 10px;
+}
+
+/* EDUCATION / ROLES */
+.edu-card {
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills span {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  background: rgba(56,189,248,0.12);
+  color: #38bdf8;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 22px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  opacity: 0.6;
+  margin-top: 40px;
+}
+/* TOP LINKS */
+.top-links {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  gap: 12px;
+  font-size: 1.4rem;
+}
+
+.top-links a {
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.top-links a:hover {
+  transform: scale(1.2);
+}
+
+/* ABOUT TEXT */
+.about-text {
+  max-width: 900px;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+/* PROJECT LINKS */
+.project-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* CERTIFICATIONS */
+.cert-list {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.cert-list li {
+  margin-bottom: 10px;
+}
+/* TOP ICON LINKS */
+/* HERO must be relative */
+.hero {
+  position: relative;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+/* TOP ICON LINKS – HERO ONLY */
+.top-links {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  gap: 12px;
+}
+
+.top-links img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  transition: transform 0.2s ease, filter 0.2s ease;
+  filter: brightness(0.95);
+}
+
+.top-links img:hover {
+  transform: scale(1.15);
+  filter: brightness(1.1);
+}
+
+
+/* CONTACT */
+.contact-card {
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+.contact-card a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
 }

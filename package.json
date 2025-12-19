@@ -1,4 +1,5 @@
 {
+  "homepage": "https://Greesma-225B1.github.io/greesma-portfolio",
   "name": "greesma-portfolio",
   "version": "0.1.0",
   "private": true,
@@ -7,16 +8,27 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.1",
     "@testing-library/user-event": "^13.5.0",
+    "bootstrap": "^5.3.8",
+    "gh-pages": "^6.3.0",
     "react": "^19.2.3",
+    "react-bootstrap": "^2.10.10",
     "react-dom": "^19.2.3",
+    "react-github-calendar": "^5.0.3",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^7.11.0",
     "react-scripts": "5.0.1",
+    "react-tsparticles": "^2.12.2",
+    "tsparticles": "^3.9.1",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+
   },
   "eslintConfig": {
     "extends": [
