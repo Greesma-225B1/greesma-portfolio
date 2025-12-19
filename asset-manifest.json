@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/greesma-portfolio/static/css/main.988fda42.css",
+    "main.js": "/greesma-portfolio/static/js/main.f45ea2e6.js",
+    "index.html": "/greesma-portfolio/index.html",
+    "main.988fda42.css.map": "/greesma-portfolio/static/css/main.988fda42.css.map",
+    "main.f45ea2e6.js.map": "/greesma-portfolio/static/js/main.f45ea2e6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.988fda42.css",
+    "static/js/main.f45ea2e6.js"
+  ]
+}
